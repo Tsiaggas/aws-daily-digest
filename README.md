@@ -5,13 +5,13 @@ Automated pipeline that tracks the [AWS "What's New"](https://aws.amazon.com/new
 ## Latest announcements
 
 <!-- LATEST:START -->
-_Last update: 2026-12-01 23:56 UTC_
+_Last update: 2026-12-03 05:06 UTC_
 
-- [Amazon Bedrock AgentCore harness now supports Amazon Ergo](https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-harness-amazon-ergo/)
-- [Announcing AWS Assurance, an AI-powered compliance service for continuous monitoring and audit readiness](https://aws.amazon.com/about-aws/whats-new/2026/12/aws-assurance-ga/)
-- [Introducing AWS Continuum for software supply chain (Preview)](https://aws.amazon.com/about-aws/whats-new/2026/12/continuum-software-supply-chain-preview/)
-- [Amazon Ergo open weight foundation model is now available on Amazon Bedrock](https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ergo-open-weight-foundation-model-amazon-bedrock/)
-- [AWS Agent Registry now includes fleet view for centralized agent governance](https://aws.amazon.com/about-aws/whats-new/2026/12/aws-agent-registry-fleet-view-governance/)
+- [AWS Ops Agent code change risk analysis is now generally available](https://aws.amazon.com/about-aws/whats-new/2026/12/ops-agent-code-change-analysis/)
+- [Announcing database branching for Amazon Aurora PostgreSQL (Preview)](https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-postgresql-branching-preview/)
+- [Simplify your network operations with AWS Ops Agent for networking, now available in preview](https://aws.amazon.com/about-aws/whats-new/2026/12/announcing-AWS-ops-agent-for-networking-preview/)
+- [AWS Ops Agent for FinOps (Preview. Formerly known as AWS FinOps Agent) now works across your AWS Organization](https://aws.amazon.com/about-aws/whats-new/2026/12/aws-ops-agent-finops/)
+- [AWS Ops Agent integrates with Well-Architected optimization](https://aws.amazon.com/about-aws/whats-new/2026/12/well-architected-optimization/)
 <!-- LATEST:END -->
 
 ## How it works
