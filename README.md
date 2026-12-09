@@ -5,13 +5,13 @@ Automated pipeline that tracks the [AWS "What's New"](https://aws.amazon.com/new
 ## Latest announcements
 
 <!-- LATEST:START -->
-_Last update: 2026-12-08 16:47 UTC_
+_Last update: 2026-12-09 19:00 UTC_
 
-- [Amazon MSK Express brokers now support Apache Kafka DeleteRecords API](https://aws.amazon.com/about-aws/whats-new/2026/12/msk-express-deleterecords-api/)
-- [AWS Direct Connect announces new location near Columbus, Ohio](https://aws.amazon.com/about-aws/whats-new/2026/12/aws-direct-connect-edged-columbus/)
-- [AWS Quick introduces usage datasets for organization-wide observability](https://aws.amazon.com/about-aws/whats-new/2026/12/aws-quick-introduces-usage-datasets-organization-wide-observability/)
-- [AWS HealthOmics now supports up to 60K run parameters](https://aws.amazon.com/about-aws/whats-new/2026/12/aws-healthomics-run-parameters-by-reference/)
-- [AWS HealthOmics now supports runtime Nextflow configuration](https://aws.amazon.com/about-aws/whats-new/2026/12/aws-healthomics-runtime-nextflow-configuration/)
+- [Amazon RDS for Oracle now supports October 2026 Release Update and Supplemental Patch Bundle](https://aws.amazon.com/about-aws/whats-new/2026/12/rds-oracle-oct-2026-ru-spb/)
+- [Account Resolution Center is now available in AWS Support](https://aws.amazon.com/about-aws/whats-new/2026/12/account-resolution-center/)
+- [Amazon S3 Tables now support up to 100,000 tables per table bucket](https://aws.amazon.com/about-aws/whats-new/2026/12/s3-tables-100k-per-bucket/)
+- [Amazon Aurora DSQL previews always-online upgrade to MVR 2026.1](https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-major-version-upgrades-preview/)
+- [Amazon ECS now provides Quick Search in the AWS Management Console](https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ecs-console-quick-search/)
 <!-- LATEST:END -->
 
 ## How it works
