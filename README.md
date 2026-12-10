@@ -5,13 +5,13 @@ Automated pipeline that tracks the [AWS "What's New"](https://aws.amazon.com/new
 ## Latest announcements
 
 <!-- LATEST:START -->
-_Last update: 2026-12-09 19:00 UTC_
+_Last update: 2026-12-10 20:56 UTC_
 
-- [Amazon RDS for Oracle now supports October 2026 Release Update and Supplemental Patch Bundle](https://aws.amazon.com/about-aws/whats-new/2026/12/rds-oracle-oct-2026-ru-spb/)
-- [Account Resolution Center is now available in AWS Support](https://aws.amazon.com/about-aws/whats-new/2026/12/account-resolution-center/)
-- [Amazon S3 Tables now support up to 100,000 tables per table bucket](https://aws.amazon.com/about-aws/whats-new/2026/12/s3-tables-100k-per-bucket/)
-- [Amazon Aurora DSQL previews always-online upgrade to MVR 2026.1](https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-major-version-upgrades-preview/)
-- [Amazon ECS now provides Quick Search in the AWS Management Console](https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ecs-console-quick-search/)
+- [Route 53 Resolver endpoints is now  available on Second Generation Outpost](https://aws.amazon.com/about-aws/whats-new/2026/12/route-53-resolver-outpost-gen-2/)
+- [AWS Marketplace now supports Tax collection and self-service tax management for sellers in Colombia](https://aws.amazon.com/about-aws/whats-new/2026/11/aws-marketplace-colombia-tax-collection/)
+- [You can now talk with AWS Quick (Preview)](https://aws.amazon.com/about-aws/whats-new/2026/12/aws-quick-talk-preview/)
+- [Amazon Redshift simplifies federated permissions setup across multiple warehouses](https://aws.amazon.com/about-aws/whats-new/2026/12/redshift-federated-permissions-multi-warehouse)
+- [AWS Transform now validates modernized .NET applications (Preview)](https://aws.amazon.com/about-aws/whats-new/2026/12/atx-dotnet-validation)
 <!-- LATEST:END -->
 
 ## How it works
