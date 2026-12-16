@@ -5,13 +5,13 @@ Automated pipeline that tracks the [AWS "What's New"](https://aws.amazon.com/new
 ## Latest announcements
 
 <!-- LATEST:START -->
-_Last update: 2026-12-14 22:45 UTC_
+_Last update: 2026-12-16 01:16 UTC_
 
-- [AWS announces general availability of Policy-Based Routing on AWS Transit Gateway](https://aws.amazon.com/about-aws/whats-new/2026/12/aws-transit-gateway-policy-based-routing/)
-- [Amazon DynamoDB global tables with multi-Region strong consistency now support converting single-Region tables with data](https://aws.amazon.com/about-aws/whats-new/2026/12/dynamodb-mrsc-convert-tables-data/)
-- [AWS CodeBuild now supports Lambda MicroVM compute](https://aws.amazon.com/about-aws/whats-new/2026/12/codebuild-lambda-microvm-support/)
-- [The AWS assistant now provides general guidance to AWS Management Console users without IAM permissions](https://aws.amazon.com/about-aws/whats-new/2026/12/aws-assistant-without-iam-permissions/)
-- [OpenAI GPT-6.3 Astra is generally available on Amazon Bedrock](https://aws.amazon.com/about-aws/whats-new/2026/12/openai-gpt-6-3-astra-on-amazon-bedrock/)
+- [AWS HealthOmics private workflows now support Requester Pays for Amazon S3 buckets](https://aws.amazon.com/about-aws/whats-new/2026/12/aws-healthomics-s3-requester-pays/)
+- [AWS Private CA now supports synchronous issuance and higher request rates](https://aws.amazon.com/about-aws/whats-new/2026/12/private-ca-synchronous-issuance/)
+- [Amazon Connect Customer now provides APIs to manage agent time-off requests and balances](https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-time-off-api/)
+- [Amazon Connect Customer now provides an event stream for agent time-off events](https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-time-off-event-stream/)
+- [Amazon Connect Customer now supports automated evaluations in two new AWS Regions](https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-automated-evaluations-new-aws-regions/)
 <!-- LATEST:END -->
 
 ## How it works
