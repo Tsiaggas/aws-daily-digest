@@ -5,13 +5,13 @@ Automated pipeline that tracks the [AWS "What's New"](https://aws.amazon.com/new
 ## Latest announcements
 
 <!-- LATEST:START -->
-_Last update: 2026-12-17 11:43 UTC_
+_Last update: 2026-12-18 11:23 UTC_
 
-- [AWS Identity and Access Management launches Cross Organization Delegation and Access](https://aws.amazon.com/about-aws/whats-new/2026/12/aws-iam-crossorgdelegationaccess/)
-- [Amazon Aurora DSQL now supports savepoints](https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-savepoints/)
-- [Amazon FSx for OpenZFS now supports up to 16x more volumes per file system and up to 20x more user and group quotas per volume](https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-fsx-openzfs-higher-volumes-and-user-group-quotas/)
-- [Amazon WorkSpaces Applications introduces WorkSpaces network optimization](https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-workspaces-applications-network-optimization/)
-- [Amazon EC2 M8a instances now available in the Europe (Stockholm) Region](https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-m8a-europe-stockholm/)
+- [Apache Iceberg materialized views now build entire data lake pipelines in SQL and run queries up to 9x faster](https://aws.amazon.com/about-aws/whats-new/2026/12/iceberg-materialized-views-for-data-pipelines/)
+- [AWS CloudFormation introduces stack alias to simplify stack renaming](https://aws.amazon.com/about-aws/whats-new/2026/12/cloudformation-stack-aliases/)
+- [Amazon Connect expands Answering Machine Detection to all outbound calls](https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-answering-machine-detection/)
+- [Amazon Connect Customer now provides visibility into AI agent traces and flow logs for self-service chat](https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-visibility-ai-agents-self-service-chat-traces-flow-logs/)
+- [Amazon MWAA Provisioned environments now available in AWS GovCloud (US)](https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-mwaa-provisioned-aws-govcloud/)
 <!-- LATEST:END -->
 
 ## How it works
