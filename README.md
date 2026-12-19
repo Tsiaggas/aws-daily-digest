@@ -5,13 +5,13 @@ Automated pipeline that tracks the [AWS "What's New"](https://aws.amazon.com/new
 ## Latest announcements
 
 <!-- LATEST:START -->
-_Last update: 2026-12-18 11:23 UTC_
+_Last update: 2026-12-19 10:49 UTC_
 
-- [Apache Iceberg materialized views now build entire data lake pipelines in SQL and run queries up to 9x faster](https://aws.amazon.com/about-aws/whats-new/2026/12/iceberg-materialized-views-for-data-pipelines/)
-- [AWS CloudFormation introduces stack alias to simplify stack renaming](https://aws.amazon.com/about-aws/whats-new/2026/12/cloudformation-stack-aliases/)
-- [Amazon Connect expands Answering Machine Detection to all outbound calls](https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-answering-machine-detection/)
-- [Amazon Connect Customer now provides visibility into AI agent traces and flow logs for self-service chat](https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-visibility-ai-agents-self-service-chat-traces-flow-logs/)
-- [Amazon MWAA Provisioned environments now available in AWS GovCloud (US)](https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-mwaa-provisioned-aws-govcloud/)
+- [AWS Control Tower AFT 1.25.0 adds AWS European Sovereign Cloud and security controls](https://aws.amazon.com/about-aws/whats-new/2026/12/aws-control-tower-aft/)
+- [Amazon Aurora DSQL now supports three-active multi-Region cluster peering](https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-three-active-multi-region-cluster-peering/)
+- [Amazon Aurora DSQL now supports PostgreSQL triggers](https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-triggers/)
+- [Amazon EC2 G7 instances now available in AWS GovCloud (US-West) Region](https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-g7-govcloud-west/)
+- [Amazon EC2 G7 instances now available in additional Regions](https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-g7-additional-regions/)
 <!-- LATEST:END -->
 
 ## How it works
