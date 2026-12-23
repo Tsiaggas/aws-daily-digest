@@ -5,13 +5,13 @@ Automated pipeline that tracks the [AWS "What's New"](https://aws.amazon.com/new
 ## Latest announcements
 
 <!-- LATEST:START -->
-_Last update: 2026-12-22 12:44 UTC_
+_Last update: 2026-12-23 12:22 UTC_
 
-- [Amazon VPC now supports custom rule limits for individual security groups](https://aws.amazon.com/about-aws/whats-new/2026/12/custom-rule-limits/)
-- [AWS Deadline Cloud now includes idle worker costs in usage explorer and budget manager](https://aws.amazon.com/about-aws/whats-new/2026/12/deadline-cloud-idle-worker-costs/)
-- [Claude Sonnet 5.6 and Claude Opus 5.6 are now available on Amazon Bedrock in AWS GovCloud (US)](https://aws.amazon.com/about-aws/whats-new/2026/12/claude-sonnet-opus-5-6-govcloud/)
-- [Amazon Connect Customer adds 50 new voices for agentic self-service](https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-50-new-voices/)
-- [Amazon Connect Customer Profiles now supports Amazon Connect Customer Global Resiliency](https://aws.amazon.com/about-aws/whats-new/2026/12/connect-profiles-global-resiliency/)
+- [AWS Account Management now supports self-service account reopening](https://aws.amazon.com/about-aws/whats-new/2026/12/aws-account-management-self-service-reopening/)
+- [Amazon S3 Tables now support writing rows directly into Apache Iceberg tables in 9 additional AWS Regions](https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-s3-tables-direct-streaming-ingestion-additional-regions/)
+- [Amazon Cognito now supports shared managed login branding](https://aws.amazon.com/about-aws/whats-new/2026/12/cognito-shared-branding/)
+- [Amazon S3 Files is now available in the AWS European Sovereign Cloud](https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-s3-files-european-sovereign-cloud/)
+- [Amazon RDS for PostgreSQL announces Extended Support minor versions 13.23-rds.20261112 ,12.22-rds.20261113, and 11.22-rds.20261202](https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-postgresql-extended-support/)
 <!-- LATEST:END -->
 
 ## How it works
